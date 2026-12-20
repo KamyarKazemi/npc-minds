@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 262" width="890" height="262" role="img" aria-label="Somebody does something. Each person who noticed judges it, and keeps a memory that fades. From memories they decide what to do and whom to tell; a listener who believes it gets a memory too.">
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.b{fill:#f6f8fa;stroke:#8c959f;stroke-width:1.5}.t{font-size:15px;font-weight:600;fill:#1f2328}.s{font-size:13px;fill:#59636e}
+.l{fill:none;stroke:#59636e;stroke-width:1.5}.h{fill:#59636e}
+@media (prefers-color-scheme:dark){.b{fill:#151b23;stroke:#656c76}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#9198a1}.h{fill:#9198a1}}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="h" d="M0 0L10 5L0 10z"/></marker></defs>
+<path class="l" d="M195 41H235" marker-end="url(#a)"/><path class="l" d="M425 41H465" marker-end="url(#a)"/><path class="l" d="M655 41H695" marker-end="url(#a)"/>
+<path class="l" d="M735 74V131H170V188" marker-end="url(#a)"/><path class="l" d="M560 131V188" marker-end="url(#a)"/>
+<path class="l" d="M655 221H695" marker-end="url(#a)"/><path class="l" d="M845 188V74" marker-end="url(#a)"/><path class="l" d="M30 188V74" marker-end="url(#a)"/>
+<rect class="b" x="5" y="8" width="190" height="66" rx="8"/><text class="t" x="100" y="37">Somebody does it</text><text class="s" x="100" y="57">Social.report()</text><rect class="b" x="235" y="8" width="190" height="66" rx="8"/><text class="t" x="330" y="37">Did I notice?</text><text class="s" x="330" y="57">done to me, saw, heard</text><rect class="b" x="465" y="8" width="190" height="66" rx="8"/><text class="t" x="560" y="37">What is it to me?</text><text class="s" x="560" y="57">personality decides</text><rect class="b" x="695" y="8" width="190" height="66" rx="8"/><text class="t" x="790" y="37">I remember it</text><text class="s" x="790" y="57">for a while</text>
+<rect class="b" x="5" y="188" width="190" height="66" rx="8"/><text class="t" x="100" y="217">What do I do?</text><text class="s" x="100" y="237">every act gets a score</text><rect class="b" x="465" y="188" width="190" height="66" rx="8"/><text class="t" x="560" y="217">Whom do I tell?</text><text class="s" x="560" y="237">not if you can hear me</text><rect class="b" x="695" y="188" width="190" height="66" rx="8"/><text class="t" x="790" y="217">Do they believe me?</text><text class="s" x="790" y="237">then they remember it too</text>
+<text class="s" x="99" y="126">confronting you</text><text class="s" x="99" y="143">is a deed too</text>
+</svg>

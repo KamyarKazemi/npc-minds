@@ -59,17 +59,7 @@ func insult(npc: NpcBody) -> void:
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Somebody does something<br/>Social.report()"] --> B{"Did I notice?<br/>done to me, saw it,<br/>heard it, missed it"}
-    B --> C["What does it mean to me?<br/>personality decides"]
-    C --> D["A memory<br/>that fades"]
-    D --> E["What do I do?<br/>every act is scored"]
-    D --> F["Whom do I tell?"]
-    F --> G{"Do I believe it?"}
-    G --> D
-    E -. "confronting somebody<br/>is a deed too" .-> A
-```
+![Somebody does something. Those who notice judge it and remember it for a while. Memories decide what they do and whom they tell, and a listener who believes it remembers it too.](docs/how-it-works.svg)
 
 * **Noticing.** A deed is seen if it is in range, in view and no wall is in between. Otherwise it may
   still be heard, if it was loud enough.
