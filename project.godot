@@ -1,0 +1,22 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="NPC Minds"
+config/description="NPCs that see, remember, judge, gossip and make up their own minds."
+run/main_scene="res://addons/npc_minds/example/example.tscn"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+
+Social="*res://addons/npc_minds/core/social.gd"
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=810
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/npc_minds/plugin.cfg")

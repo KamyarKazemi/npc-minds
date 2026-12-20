@@ -1,0 +1,63 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://addons/npc_minds/body/npc_body.gd" id="1"]
+
+[sub_resource type="CapsuleShape3D" id="shape"]
+radius = 0.32
+height = 1.75
+
+[sub_resource type="StandardMaterial3D" id="cloth"]
+albedo_color = Color(0.45, 0.5, 0.58, 1)
+roughness = 0.8
+
+[sub_resource type="CapsuleMesh" id="body"]
+radius = 0.3
+height = 1.5
+
+[sub_resource type="StandardMaterial3D" id="skin"]
+albedo_color = Color(0.8, 0.64, 0.52, 1)
+roughness = 0.7
+
+[sub_resource type="SphereMesh" id="head"]
+radius = 0.15
+height = 0.3
+
+[sub_resource type="BoxMesh" id="eyes"]
+size = Vector3(0.2, 0.05, 0.05)
+
+[node name="NPC" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("shape")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+material_override = SubResource("cloth")
+mesh = SubResource("body")
+
+[node name="Head" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.62, 0)
+material_override = SubResource("skin")
+mesh = SubResource("head")
+
+[node name="Eyes" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.64, -0.14)
+mesh = SubResource("eyes")
+
+[node name="NameTag" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.92, 0)
+pixel_size = 0.0008
+billboard = 1
+fixed_size = true
+font_size = 24
+outline_size = 8
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.5
+target_desired_distance = 0.6
+avoidance_enabled = true
+radius = 0.4
+neighbor_distance = 4.0
+max_speed = 4.0
