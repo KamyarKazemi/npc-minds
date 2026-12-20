@@ -1,5 +1,10 @@
 # NPC Minds
 
+> [!IMPORTANT]
+> ## This is not professional game design code
+>
+> It's just something that shows you can do some stuff with AI.
+
 **NPCs for Godot 4 that see what happens, judge it for themselves, remember it, and tell each other.**
 
 ![Tariq robs the Baker, the Baker confronts him, and Tariq goes and tells his friend Leila his own version](docs/demo.gif)
